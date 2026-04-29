@@ -1,3 +1,5 @@
+package tests;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -34,13 +36,9 @@ public class CheckboxesTest {
         Assert.assertFalse(checkboxes.get(0).isSelected(), "Первый чекбокс должен быть не отмечен");
 
         checkboxes.get(0).click();
-
         Assert.assertTrue(checkboxes.get(0).isSelected(), "Первый чекбокс должен быть отмечен");
-
         Assert.assertTrue(checkboxes.get(1).isSelected(), "Второй чекбокс должен быть отмечен");
-
         checkboxes.get(1).click();
-
         Assert.assertFalse(checkboxes.get(1).isSelected(), "Второй чекбокс должен быть не отмечен");
     }
 

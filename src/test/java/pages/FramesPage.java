@@ -21,5 +21,4 @@ public class FramesPage extends BasePage {
     public String getParagraphText() {
         return driver.findElement(paragraphInsideIFrame).getText();
     }
-
 }

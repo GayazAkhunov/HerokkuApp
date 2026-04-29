@@ -13,5 +13,4 @@ public class FileUploaderTest extends BaseTest {
         String uploadedFileName = fileUploaderPage.getUploadedFileName();
         assertEquals(uploadedFileName, "test.txt");
     }
-
 }
